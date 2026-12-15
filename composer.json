@@ -1,8 +1,5 @@
 {
-    "name": "td/ecommerce",
-    "description": "TD E-commerce avec FlightPHP",
     "require": {
-        "php": ">=8.1",
-        "flightphp/core": "^3.0"
+        "flightphp/core": "^3.19"
     }
 }
